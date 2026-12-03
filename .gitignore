@@ -1,0 +1,13 @@
+venv/
+venv312/
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+.env
+*.log
+dataset/*.csv
+dataset/*.xlsx
+dataset/*.xls
+models/*.joblib
+*.zip

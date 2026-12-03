@@ -1,0 +1,12 @@
+[ ] Original dataset validated
+[ ] Both models trained and evaluated
+[ ] Verify 85% target (8 of 9 test predictions)
+[ ] Verify five-fold CV and all charts
+[ ] Test live predictions and recommendations
+[ ] Capture website screenshots
+[ ] Complete prescribed 30–40 page PDF/DOC report
+[ ] Embed every chart and screenshot inside report
+[ ] Put original dataset link at very end
+[ ] ZIP source code, requirements, templates and static assets
+[ ] Final ZIP containing report and source ZIP
+[ ] Email freeinternships.in@gmail.com using provider's exact subject line (not supplied)
